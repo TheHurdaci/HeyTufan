@@ -1,0 +1,13 @@
+Bu klasöre Türkçe Vosk ses modelini koy:
+
+1) https://alphacephei.com/vosk/models adresinden "vosk-model-small-tr-0.3.zip" dosyasını indir.
+2) Zip'i aç. İçinden çıkan "vosk-model-small-tr-0.3" klasörünün İÇİNDEKİLERİ
+   (am, conf, graph, ivector ... klasörleri) buraya kopyala.
+
+Sonuç şöyle görünmeli:
+  app/src/main/assets/model-tr/am/
+  app/src/main/assets/model-tr/conf/
+  app/src/main/assets/model-tr/graph/
+  ...
+
+GitHub ile derliyorsan bunu yapmana gerek yok, model otomatik indirilir.
